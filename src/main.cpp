@@ -77,3 +77,5 @@ namespace {
         auto* fade = CCFadeOut::create(0.25f);
         auto* seq = CCSequence::create(hold, fade, nullptr);
         label->runAction(seq);
+    }
+}

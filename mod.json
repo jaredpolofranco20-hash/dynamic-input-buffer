@@ -1,0 +1,51 @@
+{
+	"geode": "4.0.0",
+	"gd": {
+		"android": "2.2074",
+		"win": "2.2074",
+		"mac": "2.2074",
+		"ios": "2.2074"
+	},
+	"id": "usuario.dynamic_input_buffer_android",
+	"name": "Dynamic Input Buffer (Android Dual / 2P)",
+	"version": "v1.3.0",
+	"developer": "TuNombre",
+	"description": "Input buffer dinámico para Android con distinción de lados P1/P2 e indicador visual en pantalla.",
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Activar Mod",
+			"description": "Activa el input buffer y la detección de toques por lado en Android.",
+			"default": true
+		},
+		"two-player-sides": {
+			"type": "bool",
+			"name": "Separar Lados (P1 Izq / P2 Der)",
+			"description": "Asocia el lado izquierdo de la pantalla a Player 1 y el derecho a Player 2.",
+			"default": true
+		},
+		"buffer-window-ms": {
+			"type": "int",
+			"name": "Ventana de Buffer (ms)",
+			"description": "Tiempo máximo antes del contacto en el que un toque sigue siendo válido.",
+			"default": 50,
+			"min": 5,
+			"max": 150,
+			"control": {
+				"slider": true
+			}
+		},
+		"buffer-orbs": {
+			"type": "bool",
+			"name": "Buffer en Orbes",
+			"description": "Permite activar orbes si tocas o mantienes justo antes de entrar en ellos.",
+			"default": true
+		},
+		"show-indicator": {
+			"type": "bool",
+			"name": "Indicador Visual Sutil",
+			"description": "Muestra un aviso breve y discreto en pantalla al ejecutar un click desde el buffer.",
+			"default": true
+		}
+	}
+}

@@ -12,8 +12,13 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Build Android .geode
-        uses: geode-sdk/build-geode-mod-docker@main
+        uses: geode-sdk/build-geode-mod@main
         with:
-          target: android64
-          upload: true
+          configure-args: -DGEODE_TARGET_PLATFORM=Android64
+
+      - name: Upload .geode artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: dynamic-input-buffer-android64
+          path: build/*.geode
           

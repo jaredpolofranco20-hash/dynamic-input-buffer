@@ -14,6 +14,8 @@ jobs:
       - name: Build Android .geode
         id: build
         uses: geode-sdk/build-geode-mod@main
+        env:
+          CPM_SOURCE_CACHE: /tmp/cpm-clean-cache
         with:
           target: Android64
 
